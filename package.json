@@ -65,7 +65,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.11.2",
     "@cucumber/cucumber": "^13.0.0",
-    "@cucumber/pretty-formatter": "^3.3.1",
+    "@cucumber/pretty-formatter": "^4.0.0",
     "@nuxt/eslint": "^1.15.0",
     "@playwright/test": "^1.60.0",
     "@types/node": "^25.9.1",
