@@ -44,7 +44,7 @@
     "@nuxtjs/i18n": "^10.4.0",
     "@prisma/adapter-pg": "^7.0.0",
     "@prisma/client": "^7.8.0",
-    "@tailwindcss/typography": "^0.5.19",
+    "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.1.0",
     "chart.js": "^4.5.1",
     "daisyui": "^5.5.20",
